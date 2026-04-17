@@ -20,10 +20,15 @@
     "typescript": "5.9.3"
   },
   "scripts": {
-    "dev": "remotion studio",
-    "build": "remotion bundle",
-    "render": "remotion render DemoStory exports/demo-story.mp4",
-    "render:quick": "remotion render DemoStory exports/demo-story.mp4 --frames=0-90",
+    "generate:images": "node scripts/generate-scene-images.cjs",
+    "generate:voice": "node scripts/generate-voice.cjs",
+    "prepare:story-input": "node scripts/load-story-input.cjs",
+    "dev": "npm run prepare:story-input && remotion studio",
+    "build": "npm run prepare:story-input && remotion bundle",
+    "render": "npm run prepare:story-input && remotion render DemoStory exports/demo-story.mp4",
+    "render:quick": "npm run prepare:story-input && remotion render DemoStory exports/demo-story.mp4 --frames=0-90",
+    "render:story": "npm run prepare:story-input && remotion render StoryVideo exports/story-video.mp4",
+    "render:story:quick": "npm run prepare:story-input && remotion render StoryVideo exports/story-video.mp4 --frames=0-180",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },

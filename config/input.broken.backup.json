@@ -1,0 +1,699 @@
+{
+  "title": "ବାପାଙ୍କ ଶେଷ ଚିଠି",
+  "audio": {
+    "enabled": true,
+    "narrationFile": "audio/narration.mp3"
+  },
+  "scenes": [
+    {
+      "headline": "ସନ୍ତୋଷ ବାବୁଙ୍କ ଘରଟା ବହୁତ ଛୋଟ ଥିଲା",
+      "body": "କିନ୍ତୁ ସେଠି ସ୍ୱପ୍ନ ବହୁତ ବଡ଼ ଥିଲା",
+      "emotion": "normal",
+      "layout": "cinematic-center",
+      "duration": 82,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "cinematic",
+      "visualPrompt": "realistic odia village house exterior, small old middle-class home, early morning light, quiet lane, cinematic wide shot, subtle emotional tone, Odisha setting"
+    },
+    {
+      "headline": "ସେ ସ୍ୱପ୍ନ ନିଜ ପାଇଁ ନୁହେଁ",
+      "body": "ସେଥିଲା ପୁଅ ରାଜୁ ପାଇଁ",
+      "emotion": "hopeful",
+      "layout": "split-emphasis",
+      "duration": 80,
+      "backgroundStyle": "ember",
+      "textStyle": "premium",
+      "visualPrompt": "realistic odia father looking at sleeping young boy under dim bulb, humble home interior, emotional fatherhood, cinematic medium shot"
+    },
+    {
+      "headline": "ସନ୍ତୋଷ ବାବୁ ପ୍ରତିଦିନ ଭୋରେ ବାହାରୁଥିଲେ",
+      "body": "ଦିନଟା ଜିତିବା ପାଇଁ ନୁହେଁ, ଘରଟା ଚଲାଇବା ପାଇଁ",
+      "emotion": "normal",
+      "layout": "subtitle-bottom",
+      "duration": 84,
+      "backgroundStyle": "ocean",
+      "textStyle": "minimal",
+      "visualPrompt": "odia middle-aged man walking out of small house at dawn with worn towel on shoulder, empty village road, soft blue morning light, cinematic realism"
+    },
+    {
+      "headline": "କେବେ ମଜୁରୀ କାମ",
+      "body": "କେବେ ରିକ୍ସା, କେବେ ଯାହା ମିଳେ ସେହି କାମ",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 81,
+      "backgroundStyle": "midnight",
+      "textStyle": "minimal",
+      "visualPrompt": "odia laborer doing hard daily wage work, sweat on face, dusty roadside, harsh sun, realistic indian middle-class struggle, cinematic close shot"
+    },
+    {
+      "headline": "ଶରୀର ଭାଙ୍ଗିଯାଏ ପର୍ଯ୍ୟନ୍ତ ସେ କାମ କରୁଥିଲେ",
+      "body": "କିନ୍ତୁ ଘରକୁ ଫେରିଲେ ମୁହଁରେ ହସ ରହୁଥିଲା",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 86,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "cinematic",
+      "visualPrompt": "tired odia father returning home at dusk with forced smile, sweaty shirt, warm orange sky, emotional cinematic medium wide frame"
+    },
+    {
+      "headline": "ରାଜୁ ପଢ଼ୁଥିବାକୁ ଦେଖି ସେ ସବୁ କଷ୍ଟ ଭୁଳିଯାଉଥିଲେ",
+      "body": "ସେଇ ଥିଲା ତାଙ୍କର ଶାନ୍ତି",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 85,
+      "backgroundStyle": "violet",
+      "textStyle": "glow",
+      "visualPrompt": "young odia boy studying under table lamp, father standing behind with gentle proud smile, small home interior, emotional warm lighting"
+    },
+    {
+      "headline": "ସେ ମନେ ମନେ କହୁଥିଲେ",
+      "body": "ମୁଁ ହାରିଲେ ଚାଲିବ, ମୋ ପୁଅ ହାରିବାକୁ ନାହିଁ",
+      "emotion": "hopeful",
+      "layout": "split-emphasis",
+      "duration": 82,
+      "backgroundStyle": "ember",
+      "textStyle": "premium",
+      "visualPrompt": "close-up of father eyes full of determination, dim room background, dramatic cinematic lighting, emotional realism"
+    },
+    {
+      "headline": "ରାଜୁ ପଢ଼ାରେ ବହୁତ ଭଲ ଥିଲା",
+      "body": "ଶିକ୍ଷକମାନେ ମଧ୍ୟ ତାଙ୍କୁ ଭଲପାଉଥିଲେ",
+      "emotion": "normal",
+      "layout": "subtitle-bottom",
+      "duration": 79,
+      "backgroundStyle": "ocean",
+      "textStyle": "premium",
+      "visualPrompt": "school classroom in Odisha, teenage boy standing with notebook, teacher praising him, realistic middle-class school atmosphere"
+    },
+    {
+      "headline": "ପ୍ରତିଟି ପରୀକ୍ଷାରେ ଭଲ ନମ୍ବର ଆସୁଥିଲା",
+      "body": "ସନ୍ତୋଷ ବାବୁଙ୍କ ଛାତି ଗର୍ବରେ ଭରିଯାଉଥିଲା",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 82,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "glow",
+      "visualPrompt": "father holding son's report card with moist eyes and smile, realistic village home interior, cinematic focus on paper and expression"
+    },
+    {
+      "headline": "କିନ୍ତୁ ସେଇ ଗର୍ବ ପଛରେ ଭୟ ମଧ୍ୟ ଥିଲା",
+      "body": "ଏତେ ଟଙ୍କା ସେ କେମିତି ଯୋଗାଡ଼ କରିବେ",
+      "emotion": "tense",
+      "layout": "subtitle-bottom",
+      "duration": 85,
+      "backgroundStyle": "midnight",
+      "textStyle": "cinematic",
+      "visualPrompt": "father sitting on floor at night with papers and fee slip, weak bulb light, worried expression, poor home, cinematic top angle"
+    },
+    {
+      "headline": "ଦଶମ ପରେ ବଡ଼ ସ୍କୁଲରେ ଭର୍ତ୍ତିର କଥା ଆସିଲା",
+      "body": "ଫିସ୍ ଶୁଣି ସେ ଚୁପ୍ ହୋଇଗଲେ",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 84,
+      "backgroundStyle": "ocean",
+      "textStyle": "minimal",
+      "visualPrompt": "father outside school office holding admission paper, worried face, school building blurred behind, realistic Indian scene"
+    },
+    {
+      "headline": "ସେ ରାତି ସାରା ହିସାବ କରିଥିଲେ",
+      "body": "କେଉଁଠୁ କେତେ ଧାର ମିଳିପାରେ",
+      "emotion": "tense",
+      "layout": "subtitle-bottom",
+      "duration": 83,
+      "backgroundStyle": "midnight",
+      "textStyle": "minimal",
+      "visualPrompt": "old notebook, small money pile, father writing expenses at night on floor, moody low light, realistic poverty detail"
+    },
+    {
+      "headline": "ସକାଳେ ସେ ନିଜ ବିବାହର ଆଠିଟା ବେଚିଦେଲେ",
+      "body": "କାହାକୁ କିଛି କହିଲେ ନାହିଁ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 88,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "cinematic",
+      "visualPrompt": "father giving old gold ring to small jewelry shop owner, emotional sacrifice, realistic Indian market lane, cinematic close shot"
+    },
+    {
+      "headline": "ରାଜୁଙ୍କ ଭର୍ତ୍ତି ହୋଇଗଲା",
+      "body": "ସନ୍ତୋଷ ବାବୁ ଚୁପ୍ଚାପ୍ ଆକାଶ ଦେଖି ହସିଥିଲେ",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 81,
+      "backgroundStyle": "ember",
+      "textStyle": "premium",
+      "visualPrompt": "father outside school gate looking at sky with relieved smile and moist eyes, bright daylight, emotional cinematic medium shot"
+    },
+    {
+      "headline": "ଘରର ଛାଦ ଝରୁଥିଲା",
+      "body": "କିନ୍ତୁ ପୁଅର ପୁସ୍ତକ ନୂଆ କିଣାଯାଉଥିଲା",
+      "emotion": "sad",
+      "layout": "split-emphasis",
+      "duration": 86,
+      "backgroundStyle": "violet",
+      "textStyle": "glow",
+      "visualPrompt": "rain dripping inside poor house while school books are neatly wrapped on table, symbolic contrast, cinematic realistic frame"
+    },
+    {
+      "headline": "ନିଜ ପାଇଁ ସେ ବର୍ଷେ ବର୍ଷେ ଜାମା କିଣିନଥିଲେ",
+      "body": "କିନ୍ତୁ ରାଜୁଙ୍କ ୟୁନିଫର୍ମ ସବୁବେଳେ ସଫା ଥିଲା",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 90,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "premium",
+      "visualPrompt": "faded clothes of father hanging beside clean pressed school uniform, realistic home wall, symbolic still-life cinematic shot"
+    },
+    {
+      "headline": "ରାଜୁ ଆସ୍ତେ ଆସ୍ତେ ବଡ଼ ହେଉଥିଲା",
+      "body": "ସ୍ୱପ୍ନ ମଧ୍ୟ ବଡ଼ ହେଉଥିଲା",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 80,
+      "backgroundStyle": "ocean",
+      "textStyle": "cinematic",
+      "visualPrompt": "montage style realistic teenage boy growing through study years, books, exam sheets, father watching from background"
+    },
+    {
+      "headline": "ଇଞ୍ଜିନିୟର ହେବାକୁ ସେ ନିଶ୍ଚୟ କଲା",
+      "body": "ସନ୍ତୋଷ ବାବୁ କେବଳ ହସି କହିଲେ, ଆଗକୁ ଚାଲ",
+      "emotion": "hopeful",
+      "layout": "split-emphasis",
+      "duration": 84,
+      "backgroundStyle": "ember",
+      "textStyle": "glow",
+      "visualPrompt": "father and son sitting together, son sharing dream, father smiling with quiet pride, evening warm light, realistic Odia home"
+    },
+    {
+      "headline": "ପଛକୁ ଦେଖିବା କାମ ମୋର",
+      "body": "ସେ କଥାଟା ରାଜୁ ସେତେବେଳେ ବୁଝିନଥିଲା",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 82,
+      "backgroundStyle": "midnight",
+      "textStyle": "premium",
+      "visualPrompt": "close emotional shot of father speaking gently to son, low warm light, cinematic depth, subtle pain in smile"
+    },
+    {
+      "headline": "କୋଚିଙ୍ଗ୍ ଫିସ୍ ପାଇଁ ସେ ଆଉ ଧାର କଲେ",
+      "body": "ଧାରଦାରମାନଙ୍କ ଆଗରେ ମୁଣ୍ଡ ନମାଇଲେ",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 87,
+      "backgroundStyle": "midnight",
+      "textStyle": "minimal",
+      "visualPrompt": "father standing humbly before local moneylender in small shop, tension in face, realistic Indian financial struggle"
+    },
+    {
+      "headline": "ଅପମାନ ସହିଲେ",
+      "body": "କିନ୍ତୁ ରାଜୁ କେବେ ସେହି ଦୃଶ୍ୟ ଦେଖିଲା ନାହିଁ",
+      "emotion": "sad",
+      "layout": "split-emphasis",
+      "duration": 81,
+      "backgroundStyle": "violet",
+      "textStyle": "cinematic",
+      "visualPrompt": "father leaving moneylender shop with lowered eyes, crowd blurred, emotional humiliation, cinematic street realism"
+    },
+    {
+      "headline": "ପରୀକ୍ଷା ଦିନ ସକାଳେ ସେ ମନ୍ଦିରକୁ ଗଲେ",
+      "body": "ଭଗବାନଙ୍କୁ କହିଲେ, ମୋ ପୁଅ ପାଇଁ ରାସ୍ତା ଖୋଲିଦିଅ",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 88,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "glow",
+      "visualPrompt": "odia father standing inside small temple with folded hands, early morning incense smoke, emotional prayer, cinematic warm lighting"
+    },
+    {
+      "headline": "କିଛି ମାସ ପରେ ଫଳ ଆସିଲା",
+      "body": "ରାଜୁ ଭଲ ରାଙ୍କ୍ ଆଣିଲା",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 79,
+      "backgroundStyle": "ember",
+      "textStyle": "premium",
+      "visualPrompt": "young boy smiling with exam result paper, father overwhelmed beside him, bright daylight, realistic success moment"
+    },
+    {
+      "headline": "ସମସ୍ତ ଗାଁରେ ସେହି ଖବର ଛଡ଼ିଗଲା",
+      "body": "ସନ୍ତୋଷ ବାବୁଙ୍କ ଆଖିରେ ଗର୍ବର ଲୁହ",
+      "emotion": "hopeful",
+      "layout": "subtitle-bottom",
+      "duration": 85,
+      "backgroundStyle": "ocean",
+      "textStyle": "cinematic",
+      "visualPrompt": "village neighbors congratulating father and son outside small house, emotional atmosphere, realistic Odisha village setting"
+    },
+    {
+      "headline": "କଲେଜ ସହରରେ ଥିଲା",
+      "body": "ଘରରୁ ବହୁତ ଦୂରେ",
+      "emotion": "sad",
+      "layout": "split-emphasis",
+      "duration": 78,
+      "backgroundStyle": "midnight",
+      "textStyle": "minimal",
+      "visualPrompt": "train platform scene with young boy and old father, distance implied, luggage bag, emotional departure mood"
+    },
+    {
+      "headline": "ରାଜୁ ପ୍ରଥମ ଥର ପାଇଁ ଘର ଛାଡ଼ିଲା",
+      "body": "ଷ୍ଟେସନରେ ସନ୍ତୋଷ ବାବୁ ଚୁପ୍ଚାପ୍ କିଛି ଟଙ୍କା ରଖିଦେଲେ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 91,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "cinematic",
+      "visualPrompt": "father secretly slipping money into son's bag at railway station, emotional farewell, realistic Indian station, cinematic close shot"
+    },
+    {
+      "headline": "ସେ ଟଙ୍କା ଧାରର ଥିଲା",
+      "body": "କିନ୍ତୁ ସେଥିରେ ବାପାଙ୍କ ଭଲପାଇବା ଅଧିକ ଥିଲା",
+      "emotion": "hopeful",
+      "layout": "split-emphasis",
+      "duration": 84,
+      "backgroundStyle": "violet",
+      "textStyle": "glow",
+      "visualPrompt": "close-up of folded notes inside bag pocket with father's rough hands, emotional symbolism, soft cinematic focus"
+    },
+    {
+      "headline": "ପ୍ରଥମ ପ୍ରଥମ ରାଜୁ ନିୟମିତ ଫୋନ୍ କରୁଥିଲା",
+      "body": "କଲେଜର କଥା, ନୂଆ ମିତ୍ରମାନଙ୍କ କଥା",
+      "emotion": "normal",
+      "layout": "subtitle-bottom",
+      "duration": 85,
+      "backgroundStyle": "ocean",
+      "textStyle": "premium",
+      "visualPrompt": "split scene style, son on hostel phone smiling, father at home listening happily on keypad phone, realistic emotional setup"
+    },
+    {
+      "headline": "ସନ୍ତୋଷ ବାବୁ ଶୁଣି ଖୁସି ହେଉଥିଲେ",
+      "body": "ଫୋନ୍ ରଖିଦେଇ ପଡ଼ୋଶୀଙ୍କୁ କହୁଥିଲେ, ମୋ ପୁଅ ଭଲ ଅଛି",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 90,
+      "backgroundStyle": "ember",
+      "textStyle": "cinematic",
+      "visualPrompt": "father smiling proudly after phone call, standing outside home speaking to neighbor, evening light, realistic village scene"
+    },
+    {
+      "headline": "ସେଇ କଥାଟା ହେଲେ ମୋ ପାଇଁ ଚାଲିବ",
+      "body": "ସେ ନିଜକୁ ଏମିତି ବୁଝାଉଥିଲେ",
+      "emotion": "sad",
+      "layout": "split-emphasis",
+      "duration": 80,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "minimal",
+      "visualPrompt": "father sitting alone after smile fades, quiet courtyard, emotional loneliness, cinematic dusk lighting"
+    },
+    {
+      "headline": "ଧୀରେ ଧୀରେ ଫୋନ୍ କମିଲା",
+      "body": "ପ୍ରତିଦିନରୁ ସପ୍ତାହକୁ, ସପ୍ତାହରୁ ମାସକୁ",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 87,
+      "backgroundStyle": "midnight",
+      "textStyle": "glow",
+      "visualPrompt": "calendar pages turning, phone lying silent on wooden stool, symbolic emotional visual, realistic home setup"
+    },
+    {
+      "headline": "ଏବଂ ପରେ କେବଳ ଆବଶ୍ୟକ ହେଲେ",
+      "body": "କଥା ମଧ୍ୟ ସଂକ୍ଷିପ୍ତ ହେଉଥିଲା",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 82,
+      "backgroundStyle": "ocean",
+      "textStyle": "minimal",
+      "visualPrompt": "young corporate man on smartphone looking distracted during call, city apartment background, emotional distance visual"
+    },
+    {
+      "headline": "ସନ୍ତୋଷ ବାବୁ ତଥାପି ଅପେକ୍ଷା କରୁଥିଲେ",
+      "body": "ଫୋନ୍ ପାଖରେ ବସି ରହୁଥିଲେ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 84,
+      "backgroundStyle": "midnight",
+      "textStyle": "cinematic",
+      "visualPrompt": "elderly odia father sitting near landline or keypad phone in dim room, waiting expression, night atmosphere, cinematic realism"
+    },
+    {
+      "headline": "ରିଙ୍ଗ୍ ହେଲେ ସେ ହଠାତ୍ ଉଠିଯାଉଥିଲେ",
+      "body": "କିନ୍ତୁ ବହୁତ ସମୟ ଭୁଲ୍ ନମ୍ବର ହୁଏ",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 85,
+      "backgroundStyle": "violet",
+      "textStyle": "premium",
+      "visualPrompt": "father quickly grabbing ringing phone with hopeful face, then expression falling, emotional close shot"
+    },
+    {
+      "headline": "ସେ ହସି କହୁଥିଲେ ଭୁଲ୍ ହେଇଛି",
+      "body": "କିନ୍ତୁ ଫୋନ୍ ରଖିଦେଇ ମୁହଁ ନିର୍ଜୀବ ହୋଇଯାଉଥିଲା",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 89,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "glow",
+      "visualPrompt": "father holding phone in silence after wrong call, weak bulb, hollow eyes, emotional loneliness, cinematic portrait shot"
+    },
+    {
+      "headline": "କଲେଜ ସରିଲା",
+      "body": "ରାଜୁଙ୍କୁ ସହରରେ ଚାକିରି ମିଳିଗଲା",
+      "emotion": "hopeful",
+      "layout": "cinematic-center",
+      "duration": 81,
+      "backgroundStyle": "ember",
+      "textStyle": "premium",
+      "visualPrompt": "young odia man in formal clothes receiving job confirmation email or letter, city backdrop, realistic aspirational look"
+    },
+    {
+      "headline": "ସନ୍ତୋଷ ବାବୁଙ୍କ ଖୁସିର ସୀମା ରହିଲା ନାହିଁ",
+      "body": "ସେ ଗାଁରେ ସବୁକୁ ମିଠା ଖୁଆଇଥିଲେ",
+      "emotion": "hopeful",
+      "layout": "subtitle-bottom",
+      "duration": 88,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "cinematic",
+      "visualPrompt": "father distributing sweets to neighbors in village lane, proud smile, realistic festive emotional scene"
+    },
+    {
+      "headline": "ଧାର ଥିଲେ ମଧ୍ୟ ସେ ମିଠା କିଣିଥିଲେ",
+      "body": "କାରଣ ଏହା ତାଙ୍କ ଜୀବନର ସବୁଠାରୁ ବଡ଼ ଦିନ ଥିଲା",
+      "emotion": "hopeful",
+      "layout": "split-emphasis",
+      "duration": 89,
+      "backgroundStyle": "ocean",
+      "textStyle": "glow",
+      "visualPrompt": "father counting few notes at sweet shop and still buying sweets, emotional sacrifice with joy, realistic Indian market"
+    },
+    {
+      "headline": "ଚାକିରି ପରେ ରାଜୁ ଆଉ ବଦଳିଗଲା",
+      "body": "ତାଙ୍କ କଥାରେ ବେଗ ଆସିଗଲା",
+      "emotion": "tense",
+      "layout": "subtitle-bottom",
+      "duration": 83,
+      "backgroundStyle": "midnight",
+      "textStyle": "minimal",
+      "visualPrompt": "young office worker walking fast in corporate hallway talking on phone, busy expression, urban success mood"
+    },
+    {
+      "headline": "ସମୟର ଅଭାବ ଆସିଗଲା",
+      "body": "ଏବଂ ସହାନୁଭୂତି କମିଗଲା",
+      "emotion": "sad",
+      "layout": "split-emphasis",
+      "duration": 82,
+      "backgroundStyle": "violet",
+      "textStyle": "premium",
+      "visualPrompt": "son ignoring repeated missed calls from father on smartphone screen, office desk, emotional distance symbolism"
+    },
+    {
+      "headline": "ସନ୍ତୋଷ ବାବୁ ଯେତେବେଳେ ପଚାରୁଥିଲେ କେବେ ଘରକୁ ଆସିବୁ",
+      "body": "ରାଜୁ ସବୁବେଳେ କହୁଥିଲା, ପରେ ଆସିବି",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 90,
+      "backgroundStyle": "ocean",
+      "textStyle": "cinematic",
+      "visualPrompt": "split scene, father speaking softly on phone from village home, son in office saying later with distracted face"
+    },
+    {
+      "headline": "ସେହି ପରେ କେବେ ଆସୁନଥିଲା",
+      "body": "ପୂଜା ଗଲା, ଦୀପାବଳି ଗଲା",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 84,
+      "backgroundStyle": "midnight",
+      "textStyle": "glow",
+      "visualPrompt": "festival lights in village home but empty doorway, father waiting alone, emotional seasonal loneliness"
+    },
+    {
+      "headline": "ସନ୍ତୋଷ ବାବୁ ତଥାପି ଘର ସଫା କରୁଥିଲେ",
+      "body": "ପୁଅ ଆସିଲେ ପସନ୍ଦ କରିବ ବୋଲି",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 84,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "minimal",
+      "visualPrompt": "elderly father cleaning small room carefully, arranging bed, emotional hope, realistic modest Odia house"
+    },
+    {
+      "headline": "ପୁରୁଣା ଖଟଟା ମରାମତ କରାଇଥିଲେ",
+      "body": "ରାଜୁଙ୍କ ପସନ୍ଦର ଆମ୍ବ ଆଚାର ମଧ୍ୟ ବନେଇ ରଖିଥିଲେ",
+      "emotion": "hopeful",
+      "layout": "subtitle-bottom",
+      "duration": 91,
+      "backgroundStyle": "ember",
+      "textStyle": "premium",
+      "visualPrompt": "father placing homemade mango pickle jar on shelf beside neatly prepared bed, emotional domestic realism"
+    },
+    {
+      "headline": "ପ୍ରତ୍ୟେକ ଛୋଟ ପ୍ରସ୍ତୁତିରେ ବର୍ଷର ଭଲପାଇବା ଲୁଚିଥିଲା",
+      "body": "କିନ୍ତୁ ସେ କେବେ ପହଞ୍ଚିଲା ନାହିଁ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 89,
+      "backgroundStyle": "violet",
+      "textStyle": "cinematic",
+      "visualPrompt": "prepared room staying empty for long time, dust gathering slowly, symbolic emotional shot, muted colors"
+    },
+    {
+      "headline": "ଏକଦିନ ପଡ଼ୋଶୀ ଦେଖିଲେ ସନ୍ତୋଷ ବାବୁ ବେଶି କାଶୁଛନ୍ତି",
+      "body": "ସେ ଆଗର ଭଳି ଶକ୍ତିଶାଳୀ ରହିନଥିଲେ",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 87,
+      "backgroundStyle": "midnight",
+      "textStyle": "minimal",
+      "visualPrompt": "elderly father coughing while sitting in courtyard, weak posture, concerned neighbor nearby, realistic emotional scene"
+    },
+    {
+      "headline": "ଦିନକୁ ଦିନ ଶରୀର ଦୁର୍ବଳ ହେଉଥିଲା",
+      "body": "କିନ୍ତୁ ସେ କାହାକୁ କିଛି କହୁନଥିଲେ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 83,
+      "backgroundStyle": "ocean",
+      "textStyle": "glow",
+      "visualPrompt": "father alone inside dim room, weak and silent, sitting on bed edge, emotionally restrained cinematic frame"
+    },
+    {
+      "headline": "କାରଣ ସେ ପୁଅକୁ ଭାର ଦେବାକୁ ଚାହୁଁନଥିଲେ",
+      "body": "ତାଙ୍କ ଅଭ୍ୟାସ ଥିଲା ନିଜ କଷ୍ଟ ନିଜେ ଲୁଚାଇରଖିବା",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 91,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "premium",
+      "visualPrompt": "father hiding medicine strip under pillow, emotional self-sacrifice, low warm light, realistic close shot"
+    },
+    {
+      "headline": "ତଥାପି ଏକ ଦିନ ଅସୁସ୍ଥତା ବହୁତ ବଢ଼ିଗଲା",
+      "body": "ପଡ଼ୋଶୀମାନେ ତାଙ୍କୁ ହସ୍ପିଟାଲକୁ ନେଲେ",
+      "emotion": "tense",
+      "layout": "cinematic-center",
+      "duration": 88,
+      "backgroundStyle": "midnight",
+      "textStyle": "cinematic",
+      "visualPrompt": "neighbors helping weak elderly man toward auto or small vehicle, urgent village medical situation, realistic cinematic tension"
+    },
+    {
+      "headline": "ହସ୍ପିଟାଲରୁ ପଡ଼ୋଶୀ ରାଜୁକୁ ଫୋନ୍ କଲେ",
+      "body": "କହିଲେ, ଶୀଘ୍ର ଆସନ୍ତୁ",
+      "emotion": "tense",
+      "layout": "subtitle-bottom",
+      "duration": 82,
+      "backgroundStyle": "violet",
+      "textStyle": "minimal",
+      "visualPrompt": "concerned neighbor making urgent phone call from hospital corridor, government hospital setting, realistic India"
+    },
+    {
+      "headline": "କିନ୍ତୁ ସେ ପଟୁରୁ ଉତ୍ତର ଆସିଲା",
+      "body": "ମୋର ମିଟିଂ ଅଛି, ପରେ ଆସିବି",
+      "emotion": "tense",
+      "layout": "split-emphasis",
+      "duration": 84,
+      "backgroundStyle": "ocean",
+      "textStyle": "glow",
+      "visualPrompt": "young office employee speaking on phone near glass office meeting room, indifferent urgency contrast, cinematic corporate realism"
+    },
+    {
+      "headline": "ସେଇ ପରେ ଆଉଥରେ ଆସିଲା",
+      "body": "କିନ୍ତୁ ଏବେ ବହୁତ ଦେରି ହୋଇଯାଇଥିଲା",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 86,
+      "backgroundStyle": "midnight",
+      "textStyle": "premium",
+      "visualPrompt": "empty hospital bed after patient gone, folded sheet, emotional silence, symbolic cinematic frame"
+    },
+    {
+      "headline": "ସନ୍ତୋଷ ବାବୁ ଘରକୁ ଫେରିଲେ ମଧ୍ୟ ପୁରୁଣା ଭଳି ରହିପାରିଲେ ନାହିଁ",
+      "body": "ତାଙ୍କ ଭିତରର ଅପେକ୍ଷା ଆଉ ଗଭୀର ହେଉଥିଲା",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 92,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "cinematic",
+      "visualPrompt": "weak father back home sitting quietly near window after hospital visit, fading light, emotional stillness"
+    },
+    {
+      "headline": "ସେ ପ୍ରତିଦିନ ଏକ ଛୋଟ ବକ୍ସ ଖୋଲୁଥିଲେ",
+      "body": "ତାହାରେ ରାଜୁଙ୍କ ଛୋଟବେଳର ସବୁ ସ୍ମୃତି ରହିଥିଲା",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 89,
+      "backgroundStyle": "ember",
+      "textStyle": "glow",
+      "visualPrompt": "old trunk box with child's drawings, school medals, fee receipts, father's rough hands touching memories, cinematic nostalgia"
+    },
+    {
+      "headline": "ପୁରୁଣା ଫିସ୍ ରସିଦ",
+      "body": "ପ୍ରଥମ ପୁରସ୍କାରର କାଗଜ, ଛୋଟବେଳର ଡ୍ରୟିଂ",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 88,
+      "backgroundStyle": "ocean",
+      "textStyle": "minimal",
+      "visualPrompt": "close-up collage of old receipts, certificates and child's drawing papers inside tin box, textured realistic detail"
+    },
+    {
+      "headline": "ସେହି ସ୍ମୃତିଗୁଡ଼ିକୁ ଧରି ସେ ବଞ୍ଚୁଥିଲେ",
+      "body": "କାରଣ ଆଜିର ନିରବତା ବହୁତ ବଡ଼ ହୋଇଯାଇଥିଲା",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 90,
+      "backgroundStyle": "midnight",
+      "textStyle": "premium",
+      "visualPrompt": "elderly father holding child's old drawing close to chest, dim interior, emotional loneliness, cinematic portrait"
+    },
+    {
+      "headline": "ଏକ ରାତିରେ ସେ କଲମ ଧରିଲେ",
+      "body": "ରାଜୁ ପାଇଁ ଏକ ଚିଠି ଲେଖିବାକୁ ବସିଗଲେ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 87,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "cinematic",
+      "visualPrompt": "old father writing letter by weak bulb light at night, shaky hands, emotional intimate close shot"
+    },
+    {
+      "headline": "ସେ ଚିଠି ଅଭିଯୋଗର ନଥିଲା",
+      "body": "ସେଥିରେ କେବଳ ଏକ ବାପାଙ୍କ ନିରବ ଅପେକ୍ଷା ଥିଲା",
+      "emotion": "sad",
+      "layout": "split-emphasis",
+      "duration": 89,
+      "backgroundStyle": "violet",
+      "textStyle": "glow",
+      "visualPrompt": "handwritten Odia letter on old paper, father pausing emotionally while writing, warm cinematic lighting"
+    },
+    {
+      "headline": "ସେ ଲେଖିଲେ",
+      "body": "ତୁ ବହୁତ ବଡ଼ ହେଲୁ, ମୋ ପାଇଁ ଗର୍ବର କଥା",
+      "emotion": "hopeful",
+      "layout": "subtitle-bottom",
+      "duration": 84,
+      "backgroundStyle": "ember",
+      "textStyle": "premium",
+      "visualPrompt": "close-up of handwritten line with emotional father in blurred background, gentle warm light"
+    },
+    {
+      "headline": "ମୁଁ ଜାଣିଛି ତୁ ବ୍ୟସ୍ତ",
+      "body": "କିନ୍ତୁ ଯଦି ସମୟ ମିଳେ, ଏକଦିନ ଆସି ମୋ ସାଙ୍ଗରେ ବସିବୁ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 91,
+      "backgroundStyle": "ocean",
+      "textStyle": "cinematic",
+      "visualPrompt": "father writing heartfelt line in letter, eyes moist, tiny room, emotional realism"
+    },
+    {
+      "headline": "ମୋର କିଛି କହିବା ନଥିଲା",
+      "body": "କେବଳ ତୋତେ ଦେଖିବାକୁ ଇଚ୍ଛା କରୁଥିଲା",
+      "emotion": "sad",
+      "layout": "split-emphasis",
+      "duration": 83,
+      "backgroundStyle": "midnight",
+      "textStyle": "glow",
+      "visualPrompt": "father folding letter carefully with trembling hands, emotional silence, cinematic close frame"
+    },
+    {
+      "headline": "ସେ ଚିଠିଟା ବକ୍ସ ଭିତରେ ରଖିଦେଲେ",
+      "body": "ଆଶା ଥିଲା, ରାଜୁ ଆସିବ",
+      "emotion": "hopeful",
+      "layout": "subtitle-bottom",
+      "duration": 81,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "minimal",
+      "visualPrompt": "old box closing over folded letter and childhood memories, symbolic emotional shot"
+    },
+    {
+      "headline": "କିନ୍ତୁ ଦିନଗୁଡ଼ିକ ଆଉ ଭାରୀ ହେଉଥିଲା",
+      "body": "ଶରୀର ହାରୁଥିଲା, ଅପେକ୍ଷା ହାରୁନଥିଲା",
+      "emotion": "sad",
+      "layout": "split-emphasis",
+      "duration": 88,
+      "backgroundStyle": "midnight",
+      "textStyle": "premium",
+      "visualPrompt": "weak father lying on bed staring toward door, empty room, emotional waiting, cinematic low light"
+    },
+    {
+      "headline": "ଏକ ସକାଳେ ଦ୍ୱାର ଖୋଲା ଥିଲା",
+      "body": "କିନ୍ତୁ ସନ୍ତୋଷ ବାବୁ ଉଠିଲେ ନାହିଁ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 90,
+      "backgroundStyle": "midnight",
+      "textStyle": "cinematic",
+      "visualPrompt": "still open doorway with morning light entering silent room, father motionless under sheet, very subtle respectful framing"
+    },
+    {
+      "headline": "ପଡ଼ୋଶୀମାନେ ବୁଝିଗଲେ",
+      "body": "ଯେଉଁ ଅପେକ୍ଷା ଥିଲା, ସେଥି ଶେଷ ହୋଇଗଲା",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 86,
+      "backgroundStyle": "violet",
+      "textStyle": "glow",
+      "visualPrompt": "neighbors standing silently outside house, grief and stillness, realistic Odisha village mourning scene"
+    },
+    {
+      "headline": "ଖବର ରାଜୁ ପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚିଲା",
+      "body": "ଏଥର ସେ ସବୁ ଛାଡ଼ି ଦୌଡ଼ିଆସିଲା",
+      "emotion": "tense",
+      "layout": "cinematic-center",
+      "duration": 84,
+      "backgroundStyle": "ocean",
+      "textStyle": "premium",
+      "visualPrompt": "young man running through station or airport in panic after receiving tragic call, emotional urgency, cinematic motion"
+    },
+    {
+      "headline": "କିନ୍ତୁ ଘରକୁ ପହଞ୍ଚିଲାବେଳେ ସବୁ ସେଷ ହୋଇଯାଇଥିଲା",
+      "body": "ଯାହାକୁ ସେ ପରେ ରଖିଥିଲା, ସେହି ସମୟ ଫେରିଲା ନାହିଁ",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 92,
+      "backgroundStyle": "midnight",
+      "textStyle": "cinematic",
+      "visualPrompt": "son entering old house and freezing in grief, funeral atmosphere already passed, emotional cinematic frame"
+    },
+    {
+      "headline": "ଘର ଭିତରେ ଅସହ୍ୟ ନିରବତା ଥିଲା",
+      "body": "ଦିୱାଲ ମଧ୍ୟ ଯେପରି ତାଙ୍କୁ ଦେଖୁଥିଲା",
+      "emotion": "sad",
+      "layout": "subtitle-bottom",
+      "duration": 87,
+      "backgroundStyle": "warm-shadow",
+      "textStyle": "glow",
+      "visualPrompt": "empty old room with father's cot, hanging towel, silent fan, emotional absence, realistic cinematic interior"
+    },
+    {
+      "headline": "ରାଜୁଙ୍କ ଆଖି ସବୁଠି ବାପାଙ୍କ ଚିହ୍ନ ଖୋଜୁଥିଲା",
+      "body": "କିନ୍ତୁ ସେ କେବଳ ଅନୁତାପ ପାଉଥିଲା",
+      "emotion": "sad",
+      "layout": "cinematic-center",
+      "duration": 86,
+      "backgroundStyle": "ember",
+      "textStyle": "premium",
+      "visualPrompt": "young man walking slowly through house touching father's belongings, guilt and grief, cinematic realism"
+    },
+    {
+      "headline": "ତାପରେ ତାଙ୍କ ଚକ୍ଷୁ ପଡ଼ିଲା
